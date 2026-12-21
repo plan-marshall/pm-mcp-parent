@@ -16,9 +16,9 @@ there, not in this repository.
   Never declare `version.quarkus` here.
 - `dependencyManagement`: `quarkus-bom` **first** (smallrye-config convergence), then the other BOMs and the managed
   third-party versions. Never a module of the product: each repository manages its own modules.
-- The Java release (`maven.compiler-plugin.release`), the proprietary licence, the `pre-commit` profile with its
-  recipe list (without `UpgradeToJava21`, which would downgrade the release), the `coverage` profile, the plugin
-  management of surefire, failsafe and `native-maven-plugin`, the SonarCloud organisation.
+- The Java release (`maven.compiler.release`) and OpenRewrite recipe list come from `cui-java-parent` 2.0.0;
+  this POM only keeps the proprietary licence override, the `coverage` profile, the plugin management of surefire,
+  failsafe and `native-maven-plugin`, and the SonarCloud organisation.
 - The deployment: `distributionManagement` points at `https://maven.pkg.github.com/plan-marshall/${pm.repository}`.
   `pm.repository` has no default in the POM; this repository sets it in `.mvn/maven.config`, a consumer in its root
   POM.

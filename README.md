@@ -1,5 +1,7 @@
 # pm-mcp-parent
 
+[![Java 25](https://img.shields.io/badge/Java-25-ed8b00)](https://openjdk.org/projects/jdk/25/)
+
 Parent POM `de.planmarshall:pm-mcp-parent` of every module of
 [plan-marshall-mcp](https://github.com/plan-marshall/plan-marshall-mcp). It inherits from
 `de.cuioss:cui-quarkus-parent` and holds what all repositories of the product share: the Java release, the licence

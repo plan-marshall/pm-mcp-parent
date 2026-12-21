@@ -11,7 +11,7 @@ release:
   create-github-release: false
 
 maven-build:
-  java-versions: '["25","26"]'
+  java-versions: '["25","27"]'
   java-version: '25'
   enable-snapshot-deploy: false
   npm-cache: false
