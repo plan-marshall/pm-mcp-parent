@@ -83,6 +83,8 @@
     </repositories>
 
     <properties>
+        <!-- OpenSSF Scorecard finds the SonarCloud analysis only by this entry in the own pom -->
+        <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <!-- Overrides the SonarCloud organisation inherited from cui-parent-pom -->
         <sonar.organization>plan-marshall</sonar.organization>
         <version.quarkus-mcp-server>3.0.0.Beta1</version.quarkus-mcp-server>
